@@ -1,5 +1,7 @@
 # Awesome Seedance 2.5（字节 Seedance 2.5 音视频提示词合集）
 
+> 📢 **迁移公告**：本仓库的提示词案例已整理到新的每日同步仓库 [awesome-seedance-2.5-prompts](https://github.com/xianyu110/awesome-seedance-2.5-prompts)（含 2.5 与通用提示词，2019 条，持续更新）。本仓库保留 `skills/` 与插件结构，继续作为 Seedance 2.5 的 Claude 技能 / 画廊项目维护。
+
 [English](README.en.md) | 简体中文
 
 这里收集了创作者明确用 **Seedance 2.5** 做出、并**公开了提示词**的电影感短片、生活流 Vlog、角色一致图生视频、奇幻世界、品牌片等。当前共 **1174 个「视频 + 公开提示词」案例**（AtlasCloudAI/awesome-seedance-2.5-prompts-skills 415 · BeatAPI/awesome-seedance-2-5-prompts 318 · LearnPrompt/awesome-seedance 141 · incendies/seedance-2.5-prompts-api-and-guide 100 · X original post 84 · X original post (author reply) 79 · EvoLinkAI/awesome-seedance-2.5-guide 24 · apimodels/awesome-seedance2.5-prompts 8 · other 4 · LearnPrompt/awesome-seedance + X 1），分 8 类。每条都署名并链接到原帖，可一键复制提示词。
