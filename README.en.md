@@ -1,5 +1,7 @@
 # Awesome Seedance 2.5
 
+> 📢 **Migration notice**: Prompt cases have been organized into the new daily-synced repo [awesome-seedance-2.5-prompts](https://github.com/xianyu110/awesome-seedance-2.5-prompts) (2.5 + generic prompts, 2019 cases, continuously updated). This repo keeps its `skills/` and plugin structure as the Seedance 2.5 Claude skills / gallery project.
+
 [简体中文](README.md) | English
 
 Public **Seedance 2.5** cases with **copyable prompts** and preview media. **1174** cases across 8 categories (AtlasCloudAI/awesome-seedance-2.5-prompts-skills 415 · BeatAPI/awesome-seedance-2-5-prompts 318 · LearnPrompt/awesome-seedance 141 · incendies/seedance-2.5-prompts-api-and-guide 100 · X original post 84 · X original post (author reply) 79 · EvoLinkAI/awesome-seedance-2.5-guide 24 · apimodels/awesome-seedance2.5-prompts 8 · other 4 · LearnPrompt/awesome-seedance + X 1) 66 · EvoLinkAI/awesome-seedance-2.5-guide 24 · apimodels/awesome-seedance2.5-prompts 8 · other 4 · LearnPrompt/awesome-seedance + X 1).
